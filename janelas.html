@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>abrir uma nova janela</h1>
+    <button onclick="abrirNovaJanela()">abrir google</button>
+
+<h2>Fechar a janela</h2>
+<button onclick="fecharjanela()">Fechar esta janela</button>
+
+<h3>ALERTA!!!</h3>
+<button onclick="alerta()">Click para ver o alerta</button>
+<script> 
+
+function abrirNovaJanela() {
+            window.open("https://www.google.com");
+        }
+function fecharjanela() {
+            window.close();
+}
+function alerta() {
+    window.alert("ALERTAAAAAAAAAA");
+}
+ </script>
+        
+</body>
+</html>

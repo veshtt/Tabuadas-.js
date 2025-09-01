@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posições de caracteres</title>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Posições de caracteres</h1>
+        <p>Digite Algo:</p>
+        <textarea id="Text"></textarea>
+        <button onclick="Textoa()">Analisar</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function Textoa() {
+         
+            const texto = document.getElementById('Text').value;
+            
+       
+            const resultadoDiv = document.getElementById('resultado');
+            
+    
+            resultadoDiv.innerHTML = '';
+
+        
+
+           
+            for (let i = 0; i < texto.length; i++) {
+                const caractere = texto[i];
+                const posicao = i + 1;
+
+                            const p = document.createElement('p');
+                
+                p.innerHTML = `<span>Posição ${posicao}:</span> <span>"${caractere}"</span>`;
+                
+                resultadoDiv.appendChild(p);
+            }
+        }
+    </script>
+</body>
+</html>
